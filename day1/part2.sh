@@ -1,0 +1,1 @@
+sort input.txt | uniq -c | sort | head -n 3 | awk 'BEGIN {accum=1} {accum=accum*$2} END {print accum}'
